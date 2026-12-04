@@ -554,24 +554,24 @@ class ConversationManager:
 **📈 Impact**: Provides smooth interview experience with natural conversation flow and comprehensive candidate assessment
 
 
-#### Challenge 2: Privacy-Focused Data Handling
+#### **Challenge 2: Privacy-Focused Data Handling**
 
-**Problem:** Handling sensitive candidate information while maintaining data protection and transparency.
+**🔴 Problem:** Handling sensitive candidate information while maintaining data protection and transparency.
 
-**Solution Approach:**
+**💡 Solution Approach:**
 - Implemented candidate consent collection before screening.
 - Used Fernet encryption to protect sensitive candidate information.
 - Integrated environment variables for secure credential configuration.
 - Added structured candidate data validation.
 - Incorporated consent and activity logging.
 
-**Technical Implementation:**
+**🛠️ Technical Implementation:**
 - Python Cryptography (Fernet)
 - Environment-based configuration
 - Pydantic data validation
 - Consent management workflows
 
-**Outcome:** Established privacy-focused data handling mechanisms and structured candidate information management.
+** 📈 Outcome:** Established privacy-focused data handling mechanisms and structured candidate information management.
 
 
 #### **Challenge 3: Real-Time Data Validation**
