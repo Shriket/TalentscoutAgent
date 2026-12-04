@@ -8,7 +8,7 @@
 ![GDPR](https://img.shields.io/badge/GDPR-Compliant-success?style=for-the-badge&logo=shield)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 
-**An Enterprise-Grade AI-Powered Hiring Assistant for Intelligent Candidate Screening**
+**An AI-Powered Hiring Assistant for Automated Candidate Screening & Structured Data Workflows**
 
 <div align="center">
 
@@ -36,72 +36,61 @@
 - [🧠 Prompt Design](#-prompt-design)
 - [🚧 Challenges & Solutions](#-challenges--solutions)
 - [📊 Performance Metrics](#-performance-metrics)
-- [🔒 GDPR Compliance](#-gdpr-compliance)
+- [🔒 Privacy and Data Protection](#-privacy-and-data-protection)
 - [🤝 Contributing](#-contributing)
 - [📄 License](#-license)
 
 ---
 
+
 ## 🌟 Project Overview
 
-**TalentScout Hiring Assistant** is a cutting-edge AI-powered recruitment platform that revolutionizes the candidate screening process. Built with enterprise-grade security and GDPR compliance, it provides intelligent, contextual interviews that assess both technical skills and cultural fit.
+**TalentScout Hiring Assistant** is an AI-powered candidate screening application built using Python, Streamlit, and Groq API. It automates the initial HR screening process through contextual conversations, candidate profiling, and role-specific technical assessments.
 
-### 🎯 **Mission Statement**
-*"To democratize intelligent hiring by providing AI-powered candidate assessment that is fair, comprehensive, and privacy-compliant."*
+The application uses Llama 3.1 8B Instant to conduct structured screening conversations, collect candidate information, and generate technical questions based on the candidate's desired role, experience level, and technology stack.
 
-### 🏆 **What Makes TalentScout Special?**
+### 🎯 Key Objectives
 
-- **🤖 AI-Driven Intelligence**: Advanced LLM integration for natural, human-like conversations
-- **⚡ Real-Time Processing**: Sub-2-second response times for seamless candidate experience
-- **🔒 Enterprise Security**: GDPR-compliant with end-to-end encryption of sensitive data
-- **📊 Comprehensive Assessment**: Collects 21+ data points with behavioral sentiment analysis
-- **📈 Scalable Architecture**: Handles concurrent users with cloud-ready deployment
+- Automate repetitive initial HR screening conversations.
+- Collect and validate structured candidate information.
+- Generate role-specific technical and behavioral questions.
+- Streamline candidate data management through Google Sheets integration.
+- Incorporate privacy-focused data handling and encryption.
 
-### 🎪 **Core Capabilities**
+### 🏗️ Core Capabilities
 
-1. **Intelligent Conversation Management**: Context-aware dialogue that adapts to candidate responses
-2. **Role-Specific Technical Assessment**: Customized questions based on job position and experience level
-3. **Real-Time Data Validation**: Smart input validation with helpful error correction
-4. **Automated Data Export**: Seamless integration with Google Sheets for HR workflow
-5. **Behavioral Analysis**: Sentiment scoring and communication style assessment
-6. **Privacy-First Design**: Complete GDPR compliance with data subject rights implementation
+1. **LLM-Powered Conversations:** Context-aware screening conversations using Groq API.
+2. **Dynamic Question Generation:** Role- and experience-specific technical questions.
+3. **Candidate Profiling:** Structured collection of education, experience, and technical skills.
+4. **Data Integration:** Candidate information export through Google Sheets API.
+5. **Privacy Controls:** Consent management and encryption of sensitive candidate information.
+
 
 ---
 
+
 ## ✨ Key Features & Capabilities
 
-<div align="center">
+### 🤖 AI-Powered Screening
+- Context-aware conversations powered by Groq API and Llama 3.1 8B Instant.
+- Dynamic technical question generation based on job role and experience.
+- Structured candidate screening with conversational follow-ups.
 
-| 🎯 **Core Features** | 🔧 **Technical Features** | 🛡️ **Security & Compliance** |
-|:-------------------:|:------------------------:|:----------------------------:|
-| Intelligent Conversation Flow | Streamlit Web Interface | GDPR Compliant Data Handling |
-| Role-Specific Technical Questions | Google Sheets Integration | AES-128 (Fernet) Data Encryption |
-| Real-Time Sentiment Analysis | Streamlit Web Architecture | Audit Logging & Monitoring |
-| Automated Testing Suite | Encryption in Transit | Consent Management UI |
-| Behavioral Assessment | Cloud-Ready Deployment | Privacy Policy Management |
-| Comprehensive Reporting | Cloud Metrics Dashboard | Consent Management System |
+### 📊 Candidate Data Management
+- Collection of personal, educational, and professional information.
+- Input validation using Pydantic.
+- Google Sheets API integration for candidate data storage and reporting.
 
-</div>
+### 🧠 Assessment Features
+- Role-specific technical question generation.
+- Behavioral screening questions.
+- TextBlob-based sentiment analysis of candidate responses.
 
-### 🚀 **Advanced Features**
-
-#### **🧠 Intelligent Assessment Engine**
-- **Adaptive Questioning**: Dynamic question generation based on candidate responses and experience level
-- **Context-Aware Validation**: Smart answer validation with empathetic follow-ups for incomplete responses
-- **Role-Based Customization**: Tailored questions for different job positions (Data Analyst, Software Developer, etc.)
-- **Experience-Level Adaptation**: Questions automatically adjust complexity based on years of experience
-
-#### **📊 Comprehensive Data Collection**
-- **Personal Information**: Full name, contact details, demographics, location
-- **Educational Background**: Graduation year, CGPA scores (10th/12th/Degree)
-- **Professional Profile**: Years of experience, desired positions, current location, work history
-- **Technical Assessment**: 5-6 role-specific technical questions with detailed evaluation
-- **Behavioral Analysis**: Sentiment scoring, communication style, and cultural fit assessment
-
-#### **🔒 Enterprise-Grade Security**
-- **Data Encryption**: Sensitive fields (email, phone, DOB) encrypted using AES-128 (Fernet) before storage
-- **Access Control**: Service account authentication with role-based permissions
-- **Audit Trail**: Complete logging of all data operations and user consent
+### 🔐 Privacy and Security
+- Candidate consent management.
+- Fernet-based encryption of sensitive candidate information.
+- Environment-based configuration for API keys and credentials.
+- Privacy-focused candidate data handling.
 
 ---
 
@@ -110,19 +99,31 @@
 ### **⚡ 5-Minute Setup**
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/shriket/talentscout-hiring-assistant.git
-cd talentscout-hiring-assistant
 
-# 2. Install dependencies
+# Clone the repository
+git clone https://github.com/Shriket/TalentscoutAgent.git
+
+# Navigate to the project directory
+cd TalentscoutAgent
+
+# Create virtual environment
+python -m venv talentscout-env
+
+# Activate environment (Windows)
+talentscout-env\Scripts\activate
+
+# Activate environment (macOS/Linux)
+source talentscout-env/bin/activate
+
+# Install dependencies
 pip install -r requirements.txt
 
-# 3. Configure environment
-cp .env.example .env
-# Edit .env with your API keys (see Installation section)
+# Configure environment variables
+# Create a .env file using .env.example
 
-# 4. Run the application
+# Run the application
 streamlit run main.py
+
 ```
 
 🎉 **That's it!** Your TalentScout instance is now running at `http://localhost:8501`
@@ -552,38 +553,26 @@ class ConversationManager:
 
 **📈 Impact**: Provides smooth interview experience with natural conversation flow and comprehensive candidate assessment
 
-#### **Challenge 2: GDPR Compliance Implementation**
 
-**🔴 Problem**: Implementing comprehensive GDPR compliance while maintaining seamless user experience and system performance.
+#### Challenge 2: Privacy-Focused Data Handling
 
-**💡 Solution Approach**:
-- **Privacy by Design**: Built compliance into core architecture from day one
-- **Granular Consent Management**: Explicit consent for each data processing activity
-- **Data Minimization**: Collect only job-relevant information
-- **Encryption at Rest**: AES-128 (Fernet) encryption for all sensitive personal data
-- **Audit Trail**: Complete logging of all data operations and user consent
+**Problem:** Handling sensitive candidate information while maintaining data protection and transparency.
 
-**🛠️ Technical Implementation**:
-```python
-class GDPRCompliance:
-    def __init__(self):
-        self.cipher_suite = Fernet(os.getenv('ENCRYPTION_KEY'))
-        self.audit_log = []
-    
-    def encrypt_sensitive_data(self, data: str) -> str:
-        return self.cipher_suite.encrypt(data.encode()).decode()
-    
-    def log_consent(self, user_id: str, consent_type: str, granted: bool):
-        self.audit_log.append({
-            'timestamp': datetime.now().isoformat(),
-            'user_id': user_id,
-            'consent_type': consent_type,
-            'granted': granted,
-            'ip_address': self.get_user_ip()
-        })
-```
+**Solution Approach:**
+- Implemented candidate consent collection before screening.
+- Used Fernet encryption to protect sensitive candidate information.
+- Integrated environment variables for secure credential configuration.
+- Added structured candidate data validation.
+- Incorporated consent and activity logging.
 
-**📈 Impact**: Implements comprehensive GDPR compliance with enterprise-grade security and transparent data handling
+**Technical Implementation:**
+- Python Cryptography (Fernet)
+- Environment-based configuration
+- Pydantic data validation
+- Consent management workflows
+
+**Outcome:** Established privacy-focused data handling mechanisms and structured candidate information management.
+
 
 #### **Challenge 3: Real-Time Data Validation**
 
@@ -611,46 +600,49 @@ def validate_email(self, email: str) -> tuple[bool, str]:
 
 ---
 
-## 📊 Performance Metrics
+## 📊 Implementation Highlights
 
-### **🎯 Development Targets**
-
-| Feature | Target | Implementation | Status |
-|---------|--------|----------------|--------|
-| **Response Time** | <3s | Optimized LLM calls | ✅ Achieved |
-| **Data Validation** | Real-time | Input validation system | ✅ Implemented |
-| **GDPR Compliance** | Full compliance | Encryption + consent forms | ✅ Implemented |
-| **User Experience** | Intuitive flow | Streamlit interface | ✅ Achieved |
-| **Data Security** | Encrypted storage | AES-128 Fernet encryption | ✅ Implemented |
-| **Error Handling** | Graceful failures | Try-catch + user feedback | ✅ Implemented |
+| Feature | Implementation |
+|---|---|
+| LLM Integration | Groq API with Llama 3.1 8B Instant |
+| Conversation Management | Context-aware screening workflow |
+| Question Generation | Role- and experience-based prompts |
+| Data Validation | Pydantic |
+| Data Integration | Google Sheets API |
+| Sentiment Analysis | TextBlob |
+| Data Encryption | Fernet encryption |
+| User Interface | Streamlit |
 
 ---
 
-## 🔒 GDPR Compliance
 
-### **🛡️ Compliance Overview**
+## 🔒 Privacy and Data Protection
 
-**TalentScout** implements comprehensive GDPR compliance measures through technical and organizational controls:
+TalentScout incorporates privacy-focused design principles and GDPR-informed data protection controls to support responsible handling of candidate information.
 
-#### **📋 GDPR Compliance Implementation**
+### 🛡️ Implemented Privacy Controls
 
-| Requirement | Status | Implementation |
-|-------------|--------|----------------|
-| Lawful Basis | ✅ | Legitimate interest + Consent |
-| Transparency | ✅ | Clear privacy notices |
-| Consent Management | ✅ | Granular consent system |
-| Data Subject Rights | ✅ | Self-service portal |
-| Data Security | ✅ | AES-128 (Fernet) encryption |
-| Data Minimization | ✅ | Job-relevant data only |
-| Audit Logging | ✅ | Complete activity logs |
-| Data Retention | ✅ | 12-month policy |
+| Area | Implementation |
+|---|---|
+| Candidate Consent | Consent collection before screening |
+| Data Protection | Fernet-based encryption of sensitive information |
+| Data Validation | Structured input validation using Pydantic |
+| Credential Security | Environment-based API key configuration |
+| Data Storage | Google Sheets API integration |
+| Activity Tracking | Consent and application activity logging |
 
-### **👤 Data Subject Rights**
+### 👤 Candidate Data Rights
 
-- **Right to Access**: One-click data export in JSON format (✅ Implemented)
-- **Right to Rectification**: Self-service data correction request form (✅ Implemented)
-- **Right to Erasure**: Secure data deletion request process (✅ Implemented)
-- **Right to Portability**: JSON structured data export (✅ Implemented)
+The application includes workflows designed to support candidate data requests:
+
+- **Right to Access:** Candidate data retrieval/export workflow.
+- **Right to Rectification:** Data correction request workflow.
+- **Right to Erasure:** Data deletion request workflow.
+- **Right to Data Portability:** Structured candidate data export.
+
+### ⚠️ Compliance Disclaimer
+
+This project demonstrates technical privacy and data protection controls inspired by GDPR principles. It has not undergone an independent legal compliance assessment or certification. Actual GDPR compliance depends on the complete data processing environment, organizational policies, and applicable legal requirements.
 
 *Note: Data correction and deletion requests are processed manually by administrators for security compliance.*
 
@@ -663,7 +655,8 @@ We welcome contributions to TalentScout! Please see our [Contributing Guidelines
 ### **🔧 Development Setup**
 ```bash
 # Fork and clone the repository
-git clone https://github.com/shriket/talentscout-hiring-assistant.git
+git clone https://github.com/Shriket/TalentscoutAgent.git
+cd TalentscoutAgent
 
 # Install development dependencies
 pip install -r requirements.txt
